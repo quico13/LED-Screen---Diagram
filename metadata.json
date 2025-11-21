@@ -1,0 +1,5 @@
+{
+  "name": "LED Mapper by Quico",
+  "description": "Una eina professional de mapatge de pantalles LED a l'estil NovaLCT. Permet configurar graelles, assignar ports de sortida, visualitzar el flux de dades i validar els límits de píxels (650k) per port.",
+  "requestFramePermissions": []
+}
